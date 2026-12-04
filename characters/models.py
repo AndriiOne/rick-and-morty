@@ -10,8 +10,8 @@ class Character(models.Model):
     class GenderChoices(models.TextChoices):
         FEMALE = "Female"
         MALE = "Male"
-        GENDERLESS = "GENDERLESS"
-        UNKNOWN = "UNKNOWN"
+        GENDERLESS = "Genderless"
+        UNKNOWN = "unknown"
 
     api_id = models.IntegerField(unique=True)
     name = models.CharField(max_length=255)
